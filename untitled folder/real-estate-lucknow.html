@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Lucknow Real Estate | All Properties, Plots & Houses for Sale</title>
+    <meta name="description" content="Browse all verified properties for sale in Lucknow. Filter by location, price, and type to find your dream home, plot, or commercial space.">
+
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/modules.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/pages/real-estate.css"> <link rel="stylesheet" href="css/pages/homepage.css"> <link rel="icon" href="assets/images/favicon.ico" type="image/x-icon">
+    </head>
+<body>
+    
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo-link">
+                <img src="assets/images/rayvaanah-logo.svg" alt="Rayvaanah Realtors" class="nav-logo">
+            </a>
+            
+            <nav class="nav-menu-desktop">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="real-estate-lucknow.html" class="active">Real Estate ▾</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="gomti-nagar-properties.html">Gomti Nagar</a></li>
+                            <li><a href="shaheed-path-plots.html">Shaheed Path</a></li>
+                            <li><a href="mahanagar-properties.html">Mahanagar</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contractor-bihar.html">Construction</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button class="nav-toggle" id="nav-toggle" aria-label="Open Menu">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="6" x2="20" y2="6"></line><line x1="4" y1="18" x2="20" y2="18"></line></svg>
+            </button>
+        </div>
+    </header>
+
+    <div class="mobile-nav" id="mobile-nav">...</div>
+    <div class="mobile-nav-overlay" id="mobile-nav-overlay"></div>
+
+    <main>
+        <section class="page-header fade-up">
+            <div class="container">
+                <h1>Lucknow Property Listings</h1>
+                <p>Find your perfect property. Filter by location, budget, and type.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                
+                <form class="filter-bar fade-up" id="filter-form">
+                    <div class="form-group">
+                        <label for="filter-type">Property Type</label>
+                        <select id="filter-type" name="type">
+                            <option value="">All Types</option>
+                            <option value="plot">Plot</option>
+                            <option value="house">House / Villa</option>
+                            <option value="commercial">Commercial</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="filter-location">Location</label>
+                        <select id="filter-location" name="location">
+                            <option value="">All Locations</option>
+                            <option value="gomti-nagar">Gomti Nagar</option>
+                            <option value="mahanagar">Mahanagar</option>
+                            <option value="shaheed-path">Shaheed Path</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="filter-budget">Budget</label>
+                        <select id="filter-budget" name="budget">
+                            <option value="">Any Budget</option>
+                            <option value="0-5000000">Below ₹50 Lac</option>
+                            <option value="5000000-10000000">₹50 Lac - ₹1 Cr</option>
+                            <option value="10000000-20000000">₹1 Cr - ₹2 Cr</option>
+                            <option value="20000000-999999999">Above ₹2 Cr</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Filter</button>
+                </form>
+
+                <div class="property-listing-grid" id="property-grid">
+                    
+                    <div class="prop-card fade-up" data-type="plot" data-location="gomti-nagar" data-price="12500000">
+                        <div class="prop-img">
+                            <span class="prop-badge">Featured</span>
+                            <img src="assets/images/lucknow-plot-1.jpg" alt="Plot in Gomti Nagar">
+                        </div>
+                        <div class="prop-info">
+                            <div class="prop-meta">Residential Plot</div>
+                            <h3>Luxury Plot in Gomti Nagar Ext.</h3>
+                            <p class="prop-loc">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                Sector 7, Gomti Nagar
+                            </p>
+                            <div class="prop-footer">
+                                <span class="prop-price">₹ 1.25 Cr</span>
+                                <a href="gomti-nagar-properties.html" class="btn-icon" aria-label="View Details">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="prop-card fade-up" data-type="commercial" data-location="shaheed-path" data-price="28000000">
+                        <div class="prop-img">
+                            <span class="prop-badge commercial">Commercial</span>
+                            <img src="assets/images/commercial-1.jpg" alt="Shop on Shaheed Path">
+                        </div>
+                        <div class="prop-info">
+                            <div class="prop-meta">Commercial Space</div>
+                            <h3>Main Road Showroom Space</h3>
+                            <p class="prop-loc">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                Shaheed Path, Near Lulu Mall
+                            </p>
+                            <div class="prop-footer">
+                                <span class="prop-price">₹ 2.80 Cr</span>
+                                <a href="shaheed-path-plots.html" class="btn-icon" aria-label="View Details">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="prop-card fade-up" data-type="house" data-location="mahanagar" data-price="35000000">
+                        <div class="prop-img">
+                            <span class="prop-badge">Ready to Move</span>
+                            <img src="assets/images/mahanagar-house.jpg" alt="Villa in Mahanagar">
+                        </div>
+                        <div class="prop-info">
+                            <div class="prop-meta">Independent House</div>
+                            <h3>4BHK Designer Villa</h3>
+                            <p class="prop-loc">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                                Mahanagar, Lucknow
+                            </p>
+                            <div class="prop-footer">
+                                <span class="prop-price">₹ 3.50 Cr</span>
+                                <a href="mahanagar-properties.html" class="btn-icon" aria-label="View Details">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    </div>
+
+                <div class="faq-section fade-up">
+                    <h2>Lucknow Real Estate FAQs</h2>
+                    <div class="faq-item">
+                        <h4>What are the best areas to invest in Lucknow?</h4>
+                        <p>Prime investment areas in Lucknow include Gomti Nagar & Gomti Nagar Vistar, Shaheed Path (due to connectivity), Mahanagar (for established value), and Hazratganj (for high-end commercial). Each serves a different investment goal.</p>
+                    </div>
+                    <div class="faq-item">
+                        <h4>Is RERA mandatory for plots in Lucknow?</h4>
+                        <p>Yes, for any new project with 8 or more plots, RERA registration is mandatory. We only deal in RERA-approved or LIDA/LDA-approved properties to ensure your investment is secure and legally compliant.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        </footer>
+
+    <div class="fab-wrapper">
+        </div>
+
+    <div class="modal-overlay" id="query-modal">
+    <div class="modal-card">
+        <button class="modal-close-btn" id="modal-close" aria-label="Close">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+        <h3>Tell Us Your Requirement</h3>
+        <p>We'll find the perfect property for you in Lucknow.</p>
+        
+        <form id="modal-form" class="lead-form">
+            <div class="form-grid">
+                <div class="form-group">
+                    <label>Name</label>
+                    <input type="text" name="name" required placeholder="Your Full Name">
+                </div>
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" name="phone" required placeholder="10-digit Number">
+                </div>
+            </div>
+            <div class="form-group">
+                <label>I am looking for...</label>
+                <select name="requirement">
+                    <option value="Plot in Gomti Nagar">Plot in Gomti Nagar</option>
+                    <option value="Plot on Shaheed Path">Plot on Shaheed Path</option>
+                    <option value.="House for Sale">House for Sale</option>
+                    <option value="Commercial Property">Commercial Property</option>
+                    <option value="Rental Property">Rental Property</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Message (Optional)</label>
+                <textarea name="message" placeholder="Any specific requirements?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Send Enquiry</button>
+        </form>
+    </div>
+</div>
+
+<div class="modal-overlay" id="exit-intent-modal">
+    <div class="modal-card modal-ad-popup">
+        <button class="modal-close-btn" id="exit-modal-close" aria-label="Close">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+        <div class="popup-content">
+            <div class="popup-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+            </div>
+            <h3>Wait! Don't Leave...</h3>
+            <p>Get a <strong>FREE consultation</strong> on any Lucknow property. Let our experts find the perfect plot or home for your budget. No fees, no obligation.</p>
+            <form id="exit-intent-form" class="lead-form">
+                <div class="form-group">
+                    <label>Phone Number</label>
+                    <input type="tel" name="phone" required placeholder="Enter your 10-digit number">
+                    <input type="hidden" name="name" value="[Exit Intent Lead]">
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Call Me Back</button>
+            </form>
+        </div>
+    </div>
+</div>
+<footer class="footer">
+    <div class="container">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <img src="assets/images/rayvaanah-logo-white.svg" alt="Rayvaanah Realtors" class="footer-logo">
+                <p>Lucknow's premier real estate consultancy. We help you buy, sell, and invest with confidence.</p>
+                <div class="social-links">
+                    <a href="https(your-insta-url)" target="_blank" aria-label="Instagram">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <a href="https(your-fb-url)" target="_blank" aria-label="Facebook">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                    </a>
+                    <a href="https(your-linkedin-url)" target="_blank" aria-label="LinkedIn">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Real Estate</h4>
+                <ul>
+                    <li><a href="gomti-nagar-properties.html">Gomti Nagar</a></li>
+                    <li><a href="shaheed-path-plots.html">Shaheed Path</a></li>
+                    <li><a href="mahanagar-properties.html">Mahanagar</a></li>
+                    <li><a href="real-estate-lucknow.html">All Listings</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Our Services</a></li>
+                    <li><a href="blog.html">Blog & News</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Stay Updated</h4>
+                <p>Get the latest Lucknow property news, investment tips, and new listings.</p>
+                <form id="newsletter-form" class="lead-form">
+                    <div class="footer-newsletter-form">
+                        <input type="email" name="email" placeholder="Your Email Address" required>
+                        <input type="hidden" name="formSource" value="Footer Newsletter">
+                        <button type="submit" aria-label="Subscribe">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 Rayvaanah Realtors. All rights reserved.
+        </div>
+    </div>
+</footer>
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/form.js"></script>
+    <script src="js/pages/real-estate.js"></script> 
+</body>
+</html>

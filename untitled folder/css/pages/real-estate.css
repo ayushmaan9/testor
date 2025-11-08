@@ -1,0 +1,83 @@
+/* /css/pages/real-estate.css (V3) */
+
+/* Page Header (Generic for all subpages) */
+.page-header {
+  padding: 4rem 0;
+  background-color: var(--color-light-grey);
+  text-align: center;
+}
+.page-header h1 {
+  font-size: 3rem;
+  color: var(--color-primary);
+  margin-bottom: 0.5rem;
+}
+.page-header p {
+  font-size: 1.15rem;
+  color: var(--color-text);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* Filter Bar */
+.filter-bar {
+  background-color: var(--color-white);
+  padding: 2rem;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  margin-bottom: 3rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  border: 1px solid var(--color-border);
+}
+.filter-bar .form-group {
+  margin-bottom: 0;
+}
+.filter-bar .btn {
+  align-self: end;
+  height: 48px; /* Match input height */
+  padding: 0.8rem 2rem;
+}
+
+/* Re-using .prop-card from homepage.css */
+/* We just need to ensure the grid is defined */
+.property-listing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 2.5rem;
+}
+
+/* FAQ Section Styling */
+.faq-section {
+  max-width: 800px;
+  margin: 5rem auto 0;
+  border-top: 1px solid var(--color-border);
+  padding-top: 4rem;
+}
+.faq-section h2 {
+  text-align: center;
+  margin-bottom: 3rem;
+  font-size: 2.5rem;
+}
+.faq-item {
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+.faq-item h4 {
+  font-family: var(--font-body);
+  font-weight: 600;
+  color: var(--color-dark);
+  font-size: 1.2rem;
+  margin-bottom: 0.75rem;
+}
+.faq-item p {
+  margin-bottom: 0;
+  line-height: 1.7;
+}
+
+@media (max-width: 768px) {
+  .filter-bar {
+    grid-template-columns: 1fr;
+  }
+}
